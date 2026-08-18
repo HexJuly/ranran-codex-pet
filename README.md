@@ -1,5 +1,7 @@
 # Ranran Codex Pet
 
+**English** | [简体中文](README.zh-CN.md)
+
 ![Nine-state overview](previews/contact-sheet.png)
 
 ## Nine Animation States
@@ -19,6 +21,18 @@
 The animations use held frames and repeated keyframes to control timing and keep important actions visible.
 
 ## Installation
+
+### Use Ranran Without Codex
+
+If you do not have Codex installed, you can still use Ranran as a standalone desktop pet on Windows:
+
+1. Download and install the latest release of [Codex Pet Desktop](https://github.com/jieyangxchen/codex-pet-desktop/releases).
+2. Download **[ranran-1.0.0.petpack](petpacks/ranran-1.0.0.petpack)** from this repository.
+3. Open Codex Pet Desktop and import the downloaded `.petpack` file.
+
+To find the file manually on GitHub, open the `petpacks` folder in this repository, select `ranran-1.0.0.petpack`, and click **Download raw file** in the upper-right corner. The bold link above opens the same file directly.
+
+Codex Pet Desktop is a separate open-source desktop application and does not require Codex to run.
 
 ### Windows
 
